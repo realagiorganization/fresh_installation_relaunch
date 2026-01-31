@@ -1065,7 +1065,7 @@ dependencies = [
  "lsp-types",
  "oxc_allocator",
  "oxc_codegen",
- "oxc_diagnostics",
+ "oxc_diagnostics 0.111.0",
  "oxc_parser",
  "oxc_span",
  "rquickjs",
@@ -2058,7 +2058,7 @@ dependencies = [
  "oxc_allocator",
  "oxc_ast_macros",
  "oxc_data_structures",
- "oxc_diagnostics",
+ "oxc_diagnostics 0.110.0",
  "oxc_estree",
  "oxc_regular_expression",
  "oxc_span",
@@ -2144,6 +2144,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "oxc_diagnostics"
+version = "0.111.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c2476bc5e5957f29cbd74a95f30ff8d7467a446947ae7294f862a440a0f4f82a"
+dependencies = [
+ "cow-utils",
+ "oxc-miette",
+ "percent-encoding",
+]
+
+[[package]]
 name = "oxc_ecmascript"
 version = "0.110.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2189,7 +2200,7 @@ dependencies = [
  "oxc_allocator",
  "oxc_ast",
  "oxc_data_structures",
- "oxc_diagnostics",
+ "oxc_diagnostics 0.110.0",
  "oxc_ecmascript",
  "oxc_regular_expression",
  "oxc_span",
@@ -2207,7 +2218,7 @@ dependencies = [
  "bitflags 2.10.0",
  "oxc_allocator",
  "oxc_ast_macros",
- "oxc_diagnostics",
+ "oxc_diagnostics 0.110.0",
  "oxc_span",
  "phf 0.13.1",
  "rustc-hash",
@@ -2226,7 +2237,7 @@ dependencies = [
  "oxc_ast",
  "oxc_ast_visit",
  "oxc_data_structures",
- "oxc_diagnostics",
+ "oxc_diagnostics 0.110.0",
  "oxc_ecmascript",
  "oxc_index",
  "oxc_span",
@@ -2298,7 +2309,7 @@ dependencies = [
  "oxc_ast_visit",
  "oxc_compat",
  "oxc_data_structures",
- "oxc_diagnostics",
+ "oxc_diagnostics 0.110.0",
  "oxc_ecmascript",
  "oxc_regular_expression",
  "oxc_semantic",
