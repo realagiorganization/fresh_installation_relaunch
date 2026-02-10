@@ -897,8 +897,8 @@
                 <a href="#features">Features</a>
                 <a href="#install">Install</a>
                 <a href="docs/">Docs</a>
-                <a href="https://github.com/sinelaw/fresh/blob/master/CHANGELOG.md" target="_blank">Changelog</a>
-                <a href="https://github.com/sinelaw/fresh" target="_blank" class="btn-github">
+                <a href="https://github.com/realagiorganization/fresh_installation_relaunch/blob/master/CHANGELOG.md" target="_blank">Changelog</a>
+                <a href="https://github.com/realagiorganization/fresh_installation_relaunch" target="_blank" class="btn-github">
                     <img src="public/github-icon.svg" alt="GitHub" width="16" height="16">
                     GitHub
                 </a>
@@ -1052,7 +1052,7 @@
     <!-- Installation Section -->
     <section class="install-section" id="install">
         <div class="install-container">
-            <h2>Installation <a href="https://github.com/sinelaw/fresh?tab=readme-ov-file#installation" target="_blank" style="font-size: 0.6em; font-weight: 400; text-decoration: underline; text-underline-offset: 4px;">even more options →</a></h2>
+            <h2>Installation <a href="https://github.com/realagiorganization/fresh_installation_relaunch?tab=readme-ov-file#installation" target="_blank" style="font-size: 0.6em; font-weight: 400; text-decoration: underline; text-underline-offset: 4px;">even more options →</a></h2>
             <div class="install-grid">
                 <div class="install-card">
                     <h3>macOS (Homebrew)</h3>
@@ -1103,7 +1103,7 @@
                 <div class="install-card">
                     <h3>Debian / Ubuntu</h3>
                     <p class="install-card-note">
-                        <a href="https://github.com/sinelaw/fresh/releases" target="_blank">Download .deb from releases</a>
+                        <a href="https://github.com/realagiorganization/fresh_installation_relaunch/releases" target="_blank">Download .deb from releases</a>
                     </p>
                     <div class="copyable">
                         <code id="cmd-deb">sudo dpkg -i fresh-editor_*.deb</code>
@@ -1117,7 +1117,7 @@
                     <h3>Pre-built Binaries</h3>
                     <p class="install-card-note" style="margin-top: 0;">
                         Download pre-built binaries for Linux, macOS, and Windows from
-                        <a href="https://github.com/sinelaw/fresh/releases" target="_blank">GitHub Releases</a>
+                        <a href="https://github.com/realagiorganization/fresh_installation_relaunch/releases" target="_blank">GitHub Releases</a>
                     </p>
                 </div>
             </div>
@@ -1207,12 +1207,12 @@
     <!-- Footer -->
     <footer>
         <div class="footer-links">
-            <a href="https://github.com/sinelaw/fresh" target="_blank">GitHub</a>
+            <a href="https://github.com/realagiorganization/fresh_installation_relaunch" target="_blank">GitHub</a>
             <a href="docs/">Documentation</a>
-            <a href="https://github.com/sinelaw/fresh/releases" target="_blank">Releases</a>
-            <a href="https://github.com/sinelaw/fresh/blob/master/CHANGELOG.md" target="_blank">Changelog</a>
-            <a href="https://github.com/sinelaw/fresh/issues" target="_blank">Issues</a>
-            <a href="https://github.com/sinelaw/fresh/discussions" target="_blank">Discussions</a>
+            <a href="https://github.com/realagiorganization/fresh_installation_relaunch/releases" target="_blank">Releases</a>
+            <a href="https://github.com/realagiorganization/fresh_installation_relaunch/blob/master/CHANGELOG.md" target="_blank">Changelog</a>
+            <a href="https://github.com/realagiorganization/fresh_installation_relaunch/issues" target="_blank">Issues</a>
+            <a href="https://github.com/realagiorganization/fresh_installation_relaunch/discussions" target="_blank">Discussions</a>
         </div>
         <p class="footer-credit">
             Created by Noam Lewis
@@ -1231,7 +1231,7 @@
         const installCommands = {
             linux: {
                 display: 'curl .../install.sh | sh',
-                full: 'curl https://raw.githubusercontent.com/sinelaw/fresh/refs/heads/master/scripts/install.sh | sh'
+                full: 'curl https://raw.githubusercontent.com/realagiorganization/fresh_installation_relaunch/refs/heads/master/scripts/install.sh | sh'
             },
             mac: {
                 display: 'brew install sinelaw/fresh/fresh-editor',
@@ -1285,7 +1285,7 @@
         });
 
         // Fetch latest version from GitHub releases
-        fetch('https://api.github.com/repos/sinelaw/fresh/releases/latest')
+        fetch('https://api.github.com/repos/realagiorganization/fresh_installation_relaunch/releases/latest')
             .then(response => {
                 if (!response.ok) throw new Error('Failed to fetch');
                 return response.json();

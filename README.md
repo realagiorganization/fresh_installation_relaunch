@@ -1,6 +1,6 @@
 # Fresh
 
-A terminal-based text editor. [Official Website →](https://sinelaw.github.io/fresh/)
+A terminal-based text editor. [Official Website →](https://realagiorganization.github.io/fresh_installation_relaunch/)
 
 **[📦 Installation Instructions](#installation)**
 
@@ -49,7 +49,7 @@ Fresh is engineered for speed. It delivers a low-latency experience, with text a
 
 Quick install (autodetect best method):
 
-`curl https://raw.githubusercontent.com/sinelaw/fresh/refs/heads/master/scripts/install.sh | sh`
+`curl https://raw.githubusercontent.com/realagiorganization/fresh_installation_relaunch/refs/heads/master/scripts/install.sh | sh`
 
 Or, pick your preferred method:
 
